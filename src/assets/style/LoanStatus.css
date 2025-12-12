@@ -1,0 +1,107 @@
+.borrow-dashboard-3 {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5f7fa;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+
+.glass-action-btn.cancel {
+  color: #ff6b6b;
+}
+
+.glass-action-btn.cancel:hover {
+  background-color: #ffebee;
+}
+
+
+.glass-table td.fixed-col:nth-child(1),
+.glass-table th.fixed-col:nth-child(1) {
+  min-width: 100px;
+  width: 100px;
+}
+
+.glass-table td.fixed-col:last-child,
+.glass-table th.fixed-col:last-child {
+  min-width: 80px;
+  width: 80px;
+  right: 0;
+  left: auto;
+}
+
+
+.glass-status.pending {
+  background-color: #fff8e1;
+  color: #ff8f00;
+}
+
+.glass-status.approved {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.glass-status.rejected {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.glass-status.cancelled {
+  background-color: #f5f5f5;
+  color: #666;
+}
+
+
+
+
+.colored-value {
+  display: inline-block;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+.loan-amount {
+  color: #2E7D32;
+  background-color: #E8F5E9;
+}
+
+.date-applied {
+  color: #1565C0;
+  background-color: #E3F2FD;
+}
+
+
+.glass-purpose {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.glass-status {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.glass-status.pending {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.glass-status.approved {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.glass-status.rejected {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.glass-status.cancelled {
+  background-color: #f5f5f5;
+  color: #616161;
+}

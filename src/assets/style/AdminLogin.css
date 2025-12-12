@@ -1,0 +1,243 @@
+.admin-login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 2rem;
+}
+
+.admin-login-glass {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 420px;
+  padding: 2.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.admin-login-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.admin-login-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  color: #3b82f6;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+.sidebar .admin-logo {
+  width: 120px;
+  height: 120px;
+  margin-left: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.admin-logo-icon {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+.admin-login-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.5px;
+}
+
+.admin-login-subtitle {
+  color: #666;
+  font-size: 0.875rem;
+  margin: 0;
+  font-weight: 400;
+}
+
+.admin-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.admin-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.admin-input-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #444;
+}
+
+.admin-input-icon {
+  width: 18px;
+  height: 18px;
+  fill: #666;
+}
+
+.admin-input {
+  padding: 0.875rem 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+.admin-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  background-color: white;
+}
+
+.admin-remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8125rem;
+}
+
+.admin-remember-me {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  color: #555;
+}
+
+.admin-checkbox {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.admin-checkmark {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.admin-checkbox:checked ~ .admin-checkmark {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.admin-checkbox:checked ~ .admin-checkmark::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 2px;
+  width: 4px;
+  height: 8px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.admin-forgot-password {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.admin-forgot-password:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.admin-login-button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.admin-login-button:hover {
+  background-color: #2563eb;
+  transform: translateY(-1px);
+}
+
+.admin-button-icon {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.admin-security-notice {
+  margin-left: 50px;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  color: #666;
+  padding: 0.75rem;
+  background-color: #f8fafc;
+  border-radius: 6px;
+  justify-content: flex-start;
+}
+
+.admin-security-icon {
+  width: 16px;
+  height: 16px;
+  fill: #666;
+}
+
+
+@media (max-width: 480px) {
+  .admin-login-glass {
+    padding: 1.75rem;
+  }
+
+  .admin-login-title {
+    font-size: 1.5rem;
+  }
+
+  .admin-login-button {
+    padding: 0.875rem;
+  }
+}
+
+.admin-error-message {
+  color: #ff6b6b;
+  background-color: #fff5f5;
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  border: 1px solid #ffc9c9;
+  text-align: center;
+}

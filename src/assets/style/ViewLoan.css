@@ -1,0 +1,66 @@
+.borrow-dashboard-1 {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5f7fa;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+
+.glass-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0;
+  position: relative;
+  padding-left: 20px;
+}
+
+.glass-title::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 5px;
+  bottom: 5px;
+  width: 4px;
+  background: #4fd1c5;
+  border-radius: 2px;
+}
+
+.glass-subtitle {
+  font-size: 0.95rem;
+  color: #718096;
+  margin: 6px 0 0 20px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+
+
+
+.colored-value {
+  display: inline-block;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-weight: normal;
+}
+
+.loan-value {
+  color: #2E7D32;
+  background-color: #E8F5E9;
+}
+
+.interest-rate {
+  color: #D84315;
+  background-color: #FBE9E7;
+}
+
+.interest-total {
+  color: #7e073a;
+  background-color: #F8BBD0;
+}
+
+
+.pay-term {
+  color: #1565C0;
+  background-color: #E3F2FD;
+}
